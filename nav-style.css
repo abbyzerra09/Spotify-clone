@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Stack+Sans+Text:wght@200..700&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    background-color: black;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    color: white;
+    margin-top: 10px;
+}
+
+
+.spotify-icon{
+     font-size: 32px;
+     margin: 10px;
+     cursor: pointer;
+}
+
+.middle-side{
+    display: flex;
+    margin-left: 180px;
+}
+
+.home-icon{
+    font-size: 18px;
+    margin: 0 10px;
+    background-color: rgba(109, 102, 102, 0.626);
+    padding: 14px;
+    border-radius: 50%;
+    color: rgba(255, 255, 255, 0.758);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.home-icon:hover{
+    color: white;
+    transform: scale(1.05);
+}
+
+.search-bar{
+    display: flex;
+    align-items: center;
+    height: 48px;
+    width: 450px;
+    border-radius: 20px;
+    background-color: #1f1f1f;
+    transition: 0.5s;
+}
+
+.search-bar:hover{
+    background-color: rgba(109, 102, 102, 0.529);
+}
+
+.search-icon{
+    padding: 0 15px;
+    font-size: 20px;
+    color: #b0a9a9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.search-bar:hover .search-icon{
+    color: rgba(255, 255, 255, 0.862);
+    transform: scale(1.1);
+}
+
+.input-box{
+    width: 75%;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    color: white;
+    font-size: 15px;
+}
+
+input:focus{
+    outline: none;
+}
+
+.folder-icon{
+    margin-left: 20px;
+    font-size: 20px;
+    color: #b0a9a9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.search-bar:hover .folder-icon{
+    color: rgba(255, 255, 255, 0.862);
+    transform: scale(1.1);
+}
+
+/* right side */
+
+.right-side{
+    display: flex;
+    width: 30%;
+    justify-content: space-around;
+    align-items: center;
+    margin-right: 25px;
+    color: #b0a9a9;
+}
+
+.login-btn{
+    padding: 8px 15px;
+    border-radius: 60px;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.2s;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+}
+
+.login-btn:hover{
+    transform: scale(1.05);
+}
+
+.download-icon{
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.download-icon:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);
+}
+
+.notification-icon, .premium{
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.notification-icon:hover, .premium:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);
+}
+
+.group-icon{
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.group-icon:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.05);
+}

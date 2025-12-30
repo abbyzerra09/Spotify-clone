@@ -1,0 +1,189 @@
+
+/* --- Tablets and Small Laptops (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+    .middle-side {
+        margin-left: 20px; /* Reduced from 180px */
+    }
+
+    .search-bar {
+        width: 300px; /* Narrower search bar */
+    }
+
+    .right-side {
+        width: 40%;
+    }
+
+    .premium, .download-icon {
+        display: none; /* Hide non-essential items on smaller screens */
+    }
+
+    .main-leftside {
+        width: 30%;
+    }
+
+    .main-rightside {
+        width: 68%;
+    }
+}
+
+/* --- Mobile Devices (max-width: 768px) --- */
+@media (max-width: 768px) {
+    /* Navigation Adjustments */
+    nav {
+        padding: 0 10px;
+    }
+
+    .middle-side {
+        margin-left: 0;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .home-icon {
+        display: none;
+    }
+
+    .right-side {
+        width: auto;
+        margin-right: 10px;
+    }
+
+    .group-icon, .notification-icon {
+        display: none; /* Keep it clean on mobile */
+    }
+
+    /* Main Content Layout Shift */
+    .main {
+        display: block; /* Change from flex to block for easier flow */
+    }
+
+    .main-rightside {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        height: auto; /* Let it grow with content */
+    }
+
+    .main-leftside {
+        display: none;
+    }
+
+
+
+    .container {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); /* Smaller cards */
+    }
+
+    /* Footer / Player Adjustments */
+    .footer-player {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .playing-bar {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    #playing-range {
+        width: 90vw; /* Make progress bar full width */
+    }
+
+    .rightside-controller {
+        display: none; /* Hide volume/extra controls on mobile to save space */
+    }
+}
+
+
+/*  */
+@media (max-width: 500px) {
+    /* Navigation Adjustments */
+    nav {
+        padding: 0 10px;
+    }
+
+    .middle-side {
+        margin-left: 0;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .search-bar {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .home-icon {
+        display: none;
+    }
+
+    .right-side {
+        width: auto;
+        margin-right: 10px;
+    }
+
+    .group-icon, .notification-icon {
+        display: none; /* Keep it clean on mobile */
+    }
+
+    /* Main Content Layout Shift */
+    .main {
+        flex-direction: column; /* Stack sidebar and main content */
+        height: auto;
+        overflow-y: visible;
+    }
+
+    .main-leftside {
+        display: none;
+    }
+
+    .main-rightside {
+        width: 100%;
+        height: 65vh;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        gap: 10px;
+    }
+
+    .container > div {
+        height: 240px;
+    }
+
+    .album-card {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .img-wrapper img {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-player {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .playing-bar {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    #playing-range {
+        width: 90vw;
+    }
+
+    .rightside-controller {
+        display: none;
+    }
+}

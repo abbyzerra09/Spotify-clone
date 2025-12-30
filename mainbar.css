@@ -1,0 +1,118 @@
+.main-rightside {
+  width: 74%;
+  height: 100%;
+  background-color: rgba(83, 80, 80, 0.626);
+  border-radius: 10px;
+  overflow: auto;
+}
+
+.header-container {
+  position: sticky;
+  top: 0;
+  background-color: #121212f4;
+  z-index: 10;
+  padding: 1px 0;
+}
+
+.main-rightside h2 {
+  margin: 15px 15px;
+}
+
+.container {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 10px;
+}
+
+.container > div {
+  background-color: #181818;
+  height: 280px;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.container > div:hover {
+  background-color: #282828;
+}
+
+/* Album Image */
+.container img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.container h1 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff93;
+  margin-left: 5px;
+  margin-top: 5px;
+}
+
+.container h5 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-left: 5px;
+  margin-top: 5px;
+  line-height: 0.95;
+}
+
+/* Container for the whole album card */
+.album-card {
+  width: 200px;
+  padding: 15px;
+  background: #181818;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  position: relative;
+}
+
+.album-card:hover {
+  background: #282828;
+}
+
+/* Image wrapper to contain the button */
+.img-wrapper {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.img-wrapper img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.hover-play-btn {
+  position: absolute;
+  right: 8px;
+  bottom: 18px;
+  width: 48px;
+  height: 48px;
+  background-color: #1db954;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: black;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.album-card:hover .hover-play-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hover-play-btn:hover {
+  transform: scale(1.05);
+  background-color: #1ed760;
+}

@@ -1,0 +1,17 @@
+::-webkit-scrollbar {
+    width: 0px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+::-webkit-scrollbar-thumb {
+    /* background: #5555558c;  */
+    background: transparent;
+    border-radius: 4px;
+}
+
+/* ::-webkit-scrollbar-thumb:hover {
+    background: #888; 
+} */

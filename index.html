@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="fabicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="nav-style.css"/>
+    <link rel="stylesheet" href="main-sidebar.css">
+    <link rel="stylesheet" href="mainbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="custom.css">
+    <link rel="stylesheet" href="responsive.css">
+  </head>
+  <body>
+
+    <!-- Nav bar -->
+    <nav>
+    <div class="left-side">
+      <div class="spotify-icon"><i class="fa-brands fa-spotify"></i></div>
+    </div>
+    <div class="middle-side">
+      <div class="home-icon"><i class="fa-regular fa-house"></i></i></div>
+      <div class="search-bar">
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="text" class="input-box" placeholder="What Do You Want to Play?"/>
+        <div class="folder-icon"><i class="fa-solid fa-folder-closed"></i></div>
+      </div>
+    </div>
+    <div class="right-side">
+      <p class="premium">Explore Premium</p>
+        <div class="download-icon"><i class="fa-regular fa-circle-down"></i></i> Install app</div>
+        <div class="notification-icon"><i class="fa-regular fa-bell"></i></div>
+        <div class="group-icon"><i class="fa-solid fa-people-group"></i></div>
+        <button class="login-btn">Login</button>
+    </div>
+    </nav>
+    <!-- nav bar ended -->
+
+    <!-- main -->
+     <div class="main">
+      <div class="main-leftside">
+        <div class="library">
+          <p>Your library</p>
+          <div>+</div>
+        </div>
+
+        <div class="main-sidebar-cards">
+          <div class="box">
+          <h4>Create Your First Playlist</h4>
+          <p>It's easy we'll help you</p>
+          <button>Create playlist</button>
+          </div>
+          <div class="box">
+          <h4>Let's find some podcast to follow</h4>
+          <p>we'll keep you update on new updates</p>
+          <button>Browse podcasts</button>
+          </div>
+        </div>
+      </div>
+      <div class="main-rightside">
+        <div class="header-container">
+        <h2>Songs for you</h2>
+      </div>
+      <div class="container"></div>
+      <!-- <div class="songs" id="songList"></div>
+
+      <h2>Popular Now</h2>
+      <div class="popular-songs" id="popularList"></div> -->
+      </div>
+     </div>
+
+     <!-- main section ended -->
+
+     <!-- footer -->
+<div class="footer-player">
+     <div class="playing-bar">
+      <img src="" alt="">
+      <div class="playing-info">Neetesh Jung Kunwar</div>
+      <div class="playing-description"> </div>
+     </div>
+     <div class="controller">
+      <div class="player">
+        <div id="shuffle"><i class="player-btn fa-solid fa-shuffle"></i></div>
+        <div id="backward"><i class="player-btn fa-solid fa-backward-step"></i></div>
+        <div><i id="play" class="player-btn fa-solid fa-circle-play"></i></div>
+        <div id="forward"><i class="player-btn fa-solid fa-forward-step"></i></div>
+        <div id="loop"><i class="player-btn fa-solid fa-repeat"></i></div>
+      </div>
+     <div>
+      <input type="range" id="playing-range" value="0">
+     </div>
+    </div>
+     
+     <div class="rightside-controller">
+      <div class="rightControl">
+      <div id="lyrics"><i class="rightControl-btn fa-solid fa-microphone"></i></div>
+      <div id="queue"><i class="rightControl-btn fa-brands fa-stack-overflow"></i></div>
+      <div id="connect-device"><i class="rightControl-btn fa-solid fa-computer"></i></div>
+      <div id="mini-player"><i class="rightControl-btn fa-regular fa-window-maximize"></i></div>
+      <div id="fullscreen"><i class="rightControl-btn fa-solid fa-maximize"></i></div>
+     </div>
+    </div>
+</div>
+<audio id="audio"></audio>
+     <!-- footer ended -->
+
+     <script src="script.js"></script>
+     <!-- <script src="script2.js"></script> -->
+  </body>
+</html>

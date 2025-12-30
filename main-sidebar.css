@@ -1,0 +1,91 @@
+/* main css */
+.main{
+    background-color: rgb(0, 0, 0);
+    min-width: 98vw;
+    height: 78vh;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.main-leftside{
+    width: 25%;
+    background-color: rgba(83, 80, 80, 0.626);
+    height: 100%;
+    border-radius: 10px;
+}
+
+.library{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 25px;
+}
+
+.library p{
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.library div{
+    background-color: rgba(109, 102, 102, 0.626);
+    font-size: 25px;
+    padding: 10px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.808);
+    transition: 0.2s;
+}
+
+.library div:hover{
+    color: white;
+    transform: scale(1.03);
+}
+
+.main-sidebar-cards{
+    margin-top: 15px;
+    height: 100%;
+}
+
+.box{
+    background-color: rgba(94, 92, 92, 0.738);
+    height: 22%;
+    width: 95%;
+    margin: 15px 8px;
+    border-radius: 15px;
+}
+
+.box h4{
+    font-weight: 600;
+    font-size: 16px;
+    padding: 15px 0 8px 12px;
+}
+
+.box p{
+    font-size: 13px;
+    padding-left: 13px;
+}
+
+.box button{
+    background-color: white;
+    color: black;
+    font-weight: 700;
+    padding: 8px 10px;
+    border: none;
+    margin: 15px 0 0 12px;
+    border-radius: 800px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.box button:hover{
+    transform: scale(1.02);
+    background-color: rgb(255, 246, 246);
+}
